@@ -438,6 +438,14 @@ a.button, a.wordmark, a.nav-link, a.sidebar-profile, a.avatar { text-decoration:
 .optional-details summary { border: 1px solid #a99bb5; border-radius: 8px; padding: 8px 12px; }
 @media(max-width:700px) { .topbar { display: none; } }
 
+/* Coordination feedback: make the next step and invitation progress explicit. */
+.readiness-summary { margin: 20px 0; padding: 14px 16px; border: 1px solid #c9d8b8; border-radius: 10px; background: #edf4e6; color: #3f5738; }
+.readiness-summary > div { display: flex; align-items: center; gap: 8px; }
+.readiness-summary p { margin: 7px 0 0; font-size: 14px; line-height: 1.45; }
+.invite-helper { display: block; margin-top: 5px; color: #5b4b64; font-size: 14px; line-height: 1.4; }
+.copy-invite { align-items: flex-start; }
+@media(max-width:640px) { .copy-invite .button { width: 100%; } .invite-helper { font-size: 13px; } }
+
 /* Warm filled controls and personal preference cards. */
 .button.secondary, .text-button { background: #ded0ef; color: #49325e; border-color: #b39bc9; }
 .button.secondary:hover, .text-button:hover { background: #cfbae6; }
